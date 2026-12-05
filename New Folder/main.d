@@ -30,9 +30,12 @@ new folder\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
 new folder\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
 new folder\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
 new folder\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+new folder\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_hcd.h
+new folder\main.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_ll_usb.h
 new folder\main.o: ../Core/Inc/tim.h
 new folder\main.o: ../Core/Inc/gpio.h
 new folder\main.o: ../motor/motor.h
 new folder\main.o: ../pid/pid.h
 new folder\main.o: ../dipan/dipan.h
 new folder\main.o: ../control/control.h
+new folder\main.o: ../gamepad/gamepad.h
